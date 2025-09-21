@@ -5,7 +5,7 @@
   
   [![Hackathon](https://img.shields.io/badge/Hackathon-NeuraX%202025-blue?style=for-the-badge)](https://github.com)
   [![Institution](https://img.shields.io/badge/Developed%20at-CMR%20Technical%20Campus-green?style=for-the-badge)](https://cmrtc.ac.in)
-  [![AI](https://img.shields.io/badge/AI-YOLO%20v11-orange?style=for-the-badge)](https://ultralytics.com)
+
   [![React](https://img.shields.io/badge/Frontend-Next.js%2015-blue?style=for-the-badge)](https://nextjs.org)
   [![Flask](https://img.shields.io/badge/Backend-Flask-red?style=for-the-badge)](https://flask.palletsprojects.com)
 </div>
